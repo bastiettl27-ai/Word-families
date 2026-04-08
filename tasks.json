@@ -1,1 +1,839 @@
 
+{
+    "Unit 1": [],
+    "Unit 2": [],
+    "Unit 3": [],
+    "Unit 4": [],
+    "Unit 5": [
+        {
+            "s": "The fireworks display was absolutely ________.",
+            "c": "spectacle",
+            "a": "spectacular"
+        },
+        {
+            "s": "We were just ________ at the big parade.",
+            "c": "spectacle",
+            "a": "spectators"
+        },
+        {
+            "s": "The Grand Canyon is a ________ sight.",
+            "c": "spectacle",
+            "a": "spectacular"
+        },
+        {
+            "s": "There were thousands of ________ at the stadium.",
+            "c": "spectacle",
+            "a": "spectators"
+        },
+        {
+            "s": "The show was a great ________ for the whole family.",
+            "c": "spectacular",
+            "a": "spectacle"
+        },
+        {
+            "s": "The ________ of the old house was spooky.",
+            "c": "empty",
+            "a": "emptiness"
+        },
+        {
+            "s": "Could you please ________ the trash can?",
+            "c": "empty",
+            "a": "empty"
+        },
+        {
+            "s": "The streets were completely ________ at night.",
+            "c": "emptiness",
+            "a": "empty"
+        },
+        {
+            "s": "She felt a strange ________ after her friends left.",
+            "c": "empty",
+            "a": "emptiness"
+        },
+        {
+            "s": "He ________ his pockets to find the key.",
+            "c": "emptiness",
+            "a": "emptied"
+        },
+        {
+            "s": "The ________ performed a perfect jump on the ice.",
+            "c": "to skate",
+            "a": "skater"
+        },
+        {
+            "s": "We love ________ on the frozen lake in winter.",
+            "c": "skater",
+            "a": "skating"
+        },
+        {
+            "s": "He bought a new pair of ________ for the season.",
+            "c": "to skate",
+            "a": "skates"
+        },
+        {
+            "s": "There were many ________ at the new ice rink.",
+            "c": "to skate",
+            "a": "skaters"
+        },
+        {
+            "s": "She goes ________ every weekend.",
+            "c": "skater",
+            "a": "skating"
+        },
+        {
+            "s": "I would like ________ a table for two at 8 PM.",
+            "c": "reserve",
+            "a": "to reserve"
+        },
+        {
+            "s": "She is very ________ and doesn't talk much.",
+            "c": "reserve",
+            "a": "reserved"
+        },
+        {
+            "s": "We have a ________ for tonight at the restaurant.",
+            "c": "reserved",
+            "a": "reserve"
+        },
+        {
+            "s": "He behaved in a very ________ way at the party.",
+            "c": "reserve",
+            "a": "reserved"
+        },
+        {
+            "s": "Did you ________ the tickets online?",
+            "c": "reserve",
+            "a": "reserve"
+        },
+        {
+            "s": "The country's ________ of cars has increased.",
+            "c": "to export",
+            "a": "export"
+        },
+        {
+            "s": "Is this product ________ to other countries?",
+            "c": "export",
+            "a": "exportable"
+        },
+        {
+            "s": "They ________ high-quality wine to Europe.",
+            "c": "export",
+            "a": "export"
+        },
+        {
+            "s": "The ________ business is very important for us.",
+            "c": "to export",
+            "a": "export"
+        },
+        {
+            "s": "These goods are ________ and meet all standards.",
+            "c": "export",
+            "a": "exportable"
+        },
+        {
+            "s": "The total bill ________ to 50 Euros.",
+            "c": "amount",
+            "a": "amounts"
+        },
+        {
+            "s": "What is the exact ________ of money you need?",
+            "c": "to amount to",
+            "a": "amount"
+        },
+        {
+            "s": "The costs ________ to more than we expected.",
+            "c": "amount",
+            "a": "amounted"
+        },
+        {
+            "s": "She has a large ________ of work to do.",
+            "c": "amount",
+            "a": "amount"
+        },
+        {
+            "s": "The debt ________ to a huge sum over the years.",
+            "c": "amount",
+            "a": "amounted"
+        },
+        {
+            "s": "The hikers got lost in the vast ________.",
+            "c": "wild",
+            "a": "wilderness"
+        },
+        {
+            "s": "The cat was acting very ________ last night.",
+            "c": "wilderness",
+            "a": "wild"
+        },
+        {
+            "s": "Survival in the ________ is not easy.",
+            "c": "wild",
+            "a": "wilderness"
+        },
+        {
+            "s": "They saw many ________ animals on their safari.",
+            "c": "wilderness",
+            "a": "wild"
+        },
+        {
+            "s": "He loves the silence of the ________.",
+            "c": "wild",
+            "a": "wilderness"
+        },
+        {
+            "s": "Please drive carefully, your ________ is our priority.",
+            "c": "safe",
+            "a": "safety"
+        },
+        {
+            "s": "The hero was celebrated as the ________ of the city.",
+            "c": "to save",
+            "a": "savior"
+        },
+        {
+            "s": "Is it ________ to swim in this river?",
+            "c": "safety",
+            "a": "safe"
+        },
+        {
+            "s": "He ________ the little boy from the fire.",
+            "c": "safety",
+            "a": "saved"
+        },
+        {
+            "s": "Always wear a helmet for your own ________.",
+            "c": "safe",
+            "a": "safety"
+        },
+        {
+            "s": "You need to ________ at least three goals to win.",
+            "c": "score",
+            "a": "score"
+        },
+        {
+            "s": "The final ________ was three to one.",
+            "c": "to score",
+            "a": "score"
+        },
+        {
+            "s": "He is the best ________ in our football team.",
+            "c": "score",
+            "a": "scorer"
+        },
+        {
+            "s": "She ________ a point in the last second.",
+            "c": "score",
+            "a": "scored"
+        },
+        {
+            "s": "What was the ________ after the first half?",
+            "c": "to score",
+            "a": "score"
+        },
+        {
+            "s": "He is a ________, he never finishes what he starts.",
+            "c": "to quit",
+            "a": "quitter"
+        },
+        {
+            "s": "She decided ________ her job and travel.",
+            "c": "quitter",
+            "a": "to quit"
+        },
+        {
+            "s": "Don't be a ________, keep trying!",
+            "c": "to quit",
+            "a": "quitter"
+        },
+        {
+            "s": "He ________ smoking two years ago.",
+            "c": "quitter",
+            "a": "quit"
+        },
+        {
+            "s": "If you ________ now, you will never know the result.",
+            "c": "quitter",
+            "a": "quit"
+        },
+        {
+            "s": "The project requires a high level of ________.",
+            "c": "to commit",
+            "a": "commitment"
+        },
+        {
+            "s": "They are a very ________ team.",
+            "c": "commitment",
+            "a": "committed"
+        },
+        {
+            "s": "You must ________ yourself to the task.",
+            "c": "commitment",
+            "a": "to commit"
+        },
+        {
+            "s": "His ________ to the club is impressive.",
+            "c": "committed",
+            "a": "commitment"
+        },
+        {
+            "s": "Are you ________ to finishing this project?",
+            "c": "commitment",
+            "a": "committed"
+        },
+        {
+            "s": "Her ________ on her parents is slowly decreasing.",
+            "c": "dependent",
+            "a": "dependence"
+        },
+        {
+            "s": "Success in life ________ on your hard work.",
+            "c": "dependence",
+            "a": "depends"
+        },
+        {
+            "s": "He is still financially ________ on his family.",
+            "c": "dependence",
+            "a": "dependent"
+        },
+        {
+            "s": "They are fighting for their ________.",
+            "c": "dependent",
+            "a": "independence"
+        },
+        {
+            "s": "The price ________ on the quality of the product.",
+            "c": "dependence",
+            "a": "depends"
+        },
+        {
+            "s": "The team showed a great fighting ________.",
+            "c": "spirit",
+            "a": "spirit"
+        },
+        {
+            "s": "Yoga is more of a ________ practice for many people.",
+            "c": "spirit",
+            "a": "spiritual"
+        },
+        {
+            "s": "She is a very ________ and lively person.",
+            "c": "spirit",
+            "a": "spirited"
+        },
+        {
+            "s": "The ________ of the game is more important than winning.",
+            "c": "spiritual",
+            "a": "spirit"
+        },
+        {
+            "s": "He seeks ________ guidance from his mentor.",
+            "c": "spirit",
+            "a": "spiritual"
+        },
+        {
+            "s": "Our ________ on technology is growing every day.",
+            "c": "reliable",
+            "a": "reliance"
+        },
+        {
+            "s": "You can always ________ him, he is very helpful.",
+            "c": "reliance",
+            "a": "rely on"
+        },
+        {
+            "s": "Is this car ________ enough for a long trip?",
+            "c": "rely on",
+            "a": "reliable"
+        },
+        {
+            "s": "He is not a very ________ person, he often forgets things.",
+            "c": "reliance",
+            "a": "reliable"
+        },
+        {
+            "s": "The company's ________ on one supplier is risky.",
+            "c": "rely on",
+            "a": "reliance"
+        },
+        {
+            "s": "Meeting the safety ________ is mandatory.",
+            "c": "to require",
+            "a": "requirements"
+        },
+        {
+            "s": "This task ________ a lot of concentration.",
+            "c": "requirement",
+            "a": "requires"
+        },
+        {
+            "s": "Is there a ________ age for this movie?",
+            "c": "to require",
+            "a": "required"
+        },
+        {
+            "s": "The job ________ several years of experience.",
+            "c": "requirement",
+            "a": "requires"
+        },
+        {
+            "s": "Silence is ________ during the exam.",
+            "c": "to require",
+            "a": "required"
+        },
+        {
+            "s": "It takes a lot of ________ to get up at 5 AM.",
+            "c": "disciplined",
+            "a": "discipline"
+        },
+        {
+            "s": "He is a very ________ athlete and never misses training.",
+            "c": "discipline",
+            "a": "disciplined"
+        },
+        {
+            "s": "The teacher had to ________ the loud student.",
+            "c": "discipline",
+            "a": "discipline"
+        },
+        {
+            "s": "She shows great ________ in her studies.",
+            "c": "disciplined",
+            "a": "discipline"
+        },
+        {
+            "s": "You need to be ________ if you want to succeed.",
+            "c": "discipline",
+            "a": "disciplined"
+        },
+        {
+            "s": "Every ________ has the right to their own opinion.",
+            "c": "individual",
+            "a": "individual"
+        },
+        {
+            "s": "We offer ________ support for every student.",
+            "c": "individual",
+            "a": "individual"
+        },
+        {
+            "s": "They treated the children as ________.",
+            "c": "individual",
+            "a": "individuals"
+        },
+        {
+            "s": "The rooms are decorated in an ________ style.",
+            "c": "individual",
+            "a": "individual"
+        },
+        {
+            "s": "He wants to express his ________.",
+            "c": "individual",
+            "a": "individuality"
+        },
+        {
+            "s": "She has the ________ to become a professional.",
+            "c": "ambitious",
+            "a": "ambition"
+        },
+        {
+            "s": "He is a very ________ young man.",
+            "c": "ambition",
+            "a": "ambitious"
+        },
+        {
+            "s": "His ________ is to climb Mount Everest.",
+            "c": "ambitious",
+            "a": "ambition"
+        },
+        {
+            "s": "They have ________ plans for the company.",
+            "c": "ambition",
+            "a": "ambitious"
+        },
+        {
+            "s": "Without ________, you will never reach your goals.",
+            "c": "ambitious",
+            "a": "ambition"
+        },
+        {
+            "s": "He is highly ________ to win the gold medal.",
+            "c": "motivation",
+            "a": "motivated"
+        },
+        {
+            "s": "The teacher's speech was very ________.",
+            "c": "motivation",
+            "a": "motivating"
+        },
+        {
+            "s": "What is your ________ for learning English?",
+            "c": "motivate",
+            "a": "motivation"
+        },
+        {
+            "s": "He needs someone ________ him to work harder.",
+            "c": "motivation",
+            "a": "to motivate"
+        },
+        {
+            "s": "A ________ student usually gets better grades.",
+            "c": "motivation",
+            "a": "motivated"
+        },
+        {
+            "s": "His ________ makes it hard for him to make friends.",
+            "c": "selfish",
+            "a": "selfishness"
+        },
+        {
+            "s": "Don't be so ________, share your toys!",
+            "c": "selfishness",
+            "a": "selfish"
+        },
+        {
+            "s": "It was a ________ act to take all the cookies.",
+            "c": "selfishness",
+            "a": "selfish"
+        },
+        {
+            "s": "He only cares about himself, he is so ________.",
+            "c": "selfishness",
+            "a": "selfish"
+        },
+        {
+            "s": "She realized that her ________ was hurting others.",
+            "c": "selfish",
+            "a": "selfishness"
+        },
+        {
+            "s": "The crowd showed great ________ for the singer.",
+            "c": "enthusiastic",
+            "a": "enthusiasm"
+        },
+        {
+            "s": "They were very ________ about the school trip.",
+            "c": "enthusiasm",
+            "a": "enthusiastic"
+        },
+        {
+            "s": "He ________ agreed to help us with the project.",
+            "c": "enthusiasm",
+            "a": "enthusiastically"
+        },
+        {
+            "s": "Her ________ for music is infectious.",
+            "c": "enthusiastic",
+            "a": "enthusiasm"
+        },
+        {
+            "s": "Are you ________ about your new job?",
+            "c": "enthusiasm",
+            "a": "enthusiastic"
+        },
+        {
+            "s": "There is a lot of ________ between the teams.",
+            "c": "to compete",
+            "a": "competition"
+        },
+        {
+            "s": "It is hard ________ with world-class athletes.",
+            "c": "competition",
+            "a": "to compete"
+        },
+        {
+            "s": "The market is very ________ these days.",
+            "c": "competition",
+            "a": "competitive"
+        },
+        {
+            "s": "She won the first prize in the ________.",
+            "c": "to compete",
+            "a": "competition"
+        },
+        {
+            "s": "He has a very ________ personality.",
+            "c": "competition",
+            "a": "competitive"
+        },
+        {
+            "s": "The shop is looking ________ new staff.",
+            "c": "hire",
+            "a": "to hire"
+        },
+        {
+            "s": "The ________ of the equipment was expensive.",
+            "c": "to hire",
+            "a": "hire"
+        },
+        {
+            "s": "We ________ a car for our holiday in Italy.",
+            "c": "hire",
+            "a": "hired"
+        },
+        {
+            "s": "Is the new ________ doing a good job?",
+            "c": "to hire",
+            "a": "hire"
+        },
+        {
+            "s": "They are ________ workers for the harvest.",
+            "c": "hire",
+            "a": "hiring"
+        },
+        {
+            "s": "The mountain ________ showed us the path.",
+            "c": "to guide",
+            "a": "guide"
+        },
+        {
+            "s": "We went on a ________ tour through the city.",
+            "c": "to guide",
+            "a": "guided"
+        },
+        {
+            "s": "She ________ the tourists through the museum.",
+            "c": "guide",
+            "a": "guided"
+        },
+        {
+            "s": "The stars ________ the sailors at night.",
+            "c": "guide",
+            "a": "guided"
+        },
+        {
+            "s": "This book is a great ________ for beginners.",
+            "c": "guide",
+            "a": "guide"
+        },
+        {
+            "s": "I ________ to tell the truth in court.",
+            "c": "swear",
+            "a": "swear"
+        },
+        {
+            "s": "He ________ that he didn't steal the money.",
+            "c": "swear",
+            "a": "swore"
+        },
+        {
+            "s": "She made a ________ to protect her family.",
+            "c": "swear",
+            "a": "swear"
+        },
+        {
+            "s": "Don't ________ in front of the children!",
+            "c": "swear",
+            "a": "swear"
+        },
+        {
+            "s": "He ________ to never speak to her again.",
+            "c": "swear",
+            "a": "swore"
+        },
+        {
+            "s": "The ________ of his dog made him very sad.",
+            "c": "dead",
+            "a": "death"
+        },
+        {
+            "s": "He has been ________ for many years.",
+            "c": "death",
+            "a": "dead"
+        },
+        {
+            "s": "Plants ________ without water and sunlight.",
+            "c": "dead",
+            "a": "die"
+        },
+        {
+            "s": "The news of her ________ shocked everyone.",
+            "c": "die",
+            "a": "death"
+        },
+        {
+            "s": "The leaves on the trees are ________.",
+            "c": "death",
+            "a": "dead"
+        },
+        {
+            "s": "He ________ at his friends from the street.",
+            "c": "wave",
+            "a": "waved"
+        },
+        {
+            "s": "The ocean has very high ________ today.",
+            "c": "wavy",
+            "a": "waves"
+        },
+        {
+            "s": "She has beautiful ________ hair.",
+            "c": "wave",
+            "a": "wavy"
+        },
+        {
+            "s": "He gave a friendly ________ as he left.",
+            "c": "wave",
+            "a": "wave"
+        },
+        {
+            "s": "The tall grass was ________ in the wind.",
+            "c": "wave",
+            "a": "waving"
+        },
+        {
+            "s": "Please ________ the door open for me.",
+            "c": "hold",
+            "a": "hold"
+        },
+        {
+            "s": "She has a firm ________ on the steering wheel.",
+            "c": "to hold",
+            "a": "hold"
+        },
+        {
+            "s": "He ________ the baby in his arms.",
+            "c": "hold",
+            "a": "held"
+        },
+        {
+            "s": "The ________ of the luggage is very strong.",
+            "c": "to hold",
+            "a": "hold"
+        },
+        {
+            "s": "Can you ________ my bag for a second?",
+            "c": "hold",
+            "a": "hold"
+        },
+        {
+            "s": "It's ________ cold outside, wear a jacket!",
+            "c": "to freeze",
+            "a": "freezing"
+        },
+        {
+            "s": "Water ________ at zero degrees Celsius.",
+            "c": "freezing",
+            "a": "freezes"
+        },
+        {
+            "s": "We put the meat in the ________.",
+            "c": "freeze",
+            "a": "freezer"
+        },
+        {
+            "s": "I'm ________! Can we turn on the heating?",
+            "c": "freeze",
+            "a": "freezing"
+        },
+        {
+            "s": "The lake is ________ over in winter.",
+            "c": "freeze",
+            "a": "frozen"
+        },
+        {
+            "s": "The high ________ makes the air feel heavy.",
+            "c": "humid",
+            "a": "humidity"
+        },
+        {
+            "s": "It is very ________ in the tropical rainforest.",
+            "c": "humidity",
+            "a": "humid"
+        },
+        {
+            "s": "I hate the ________ of the summer heat.",
+            "c": "humid",
+            "a": "humidity"
+        },
+        {
+            "s": "The climate here is hot and ________.",
+            "c": "humidity",
+            "a": "humid"
+        },
+        {
+            "s": "Plants grow well in high ________.",
+            "c": "humid",
+            "a": "humidity"
+        },
+        {
+            "s": "His performance made a lasting ________.",
+            "c": "to impress",
+            "a": "impression"
+        },
+        {
+            "s": "The mountains are very ________.",
+            "c": "impression",
+            "a": "impressive"
+        },
+        {
+            "s": "She ________ everyone with her singing talent.",
+            "c": "impression",
+            "a": "impressed"
+        },
+        {
+            "s": "What was your first ________ of the city?",
+            "c": "impress",
+            "a": "impression"
+        },
+        {
+            "s": "He tried ________ his boss with hard work.",
+            "c": "impression",
+            "a": "to impress"
+        },
+        {
+            "s": "The theme park is a great tourist ________.",
+            "c": "attractive",
+            "a": "attraction"
+        },
+        {
+            "s": "She is a very ________ and kind woman.",
+            "c": "attraction",
+            "a": "attractive"
+        },
+        {
+            "s": "Magnets ________ certain types of metal.",
+            "c": "attractive",
+            "a": "attract"
+        },
+        {
+            "s": "What is the main ________ of this town?",
+            "c": "attract",
+            "a": "attraction"
+        },
+        {
+            "s": "The flowers ________ many butterflies.",
+            "c": "attraction",
+            "a": "attract"
+        },
+        {
+            "s": "The price is ________ of all taxes.",
+            "c": "inclusion",
+            "a": "inclusive"
+        },
+        {
+            "s": "We try ________ everyone in the activities.",
+            "c": "inclusion",
+            "a": "to include"
+        },
+        {
+            "s": "The ________ of new members was welcomed.",
+            "c": "include",
+            "a": "inclusion"
+        },
+        {
+            "s": "Is breakfast ________ in the room price?",
+            "c": "inclusion",
+            "a": "included"
+        },
+        {
+            "s": "They promote the ________ of disabled people.",
+            "c": "include",
+            "a": "inclusion"
+        }
+    ],
+    "Unit 6": [],
+    "Unit 7": [],
+    "Unit 8": [],
+    "Unit 9": [],
+    "Unit 10": []
+}
